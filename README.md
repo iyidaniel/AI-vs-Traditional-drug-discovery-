@@ -2,7 +2,7 @@
 
 An interactive dashboard comparing AI-assisted and traditional drug discovery pipelines across development timelines, cost, success rates, and investment trends — built from data synthesised across peer-reviewed literature and industry reports (2019–2025).
 
-**[View the live dashboard →](#)** *(add your GitHub Pages link here once enabled)*
+**[View the live dashboard →](#)** *(https://iyidaniel.github.io/AI-vs-Traditional-drug-discovery-/)*
 
 ![Dashboard preview](#) *(add a screenshot of the Overview tab here)*
 
