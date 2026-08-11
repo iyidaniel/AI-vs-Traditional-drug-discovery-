@@ -4,7 +4,7 @@ An interactive dashboard comparing AI-assisted and traditional drug discovery pi
 
 **[View the live dashboard →](#)** *(https://iyidaniel.github.io/AI-vs-Traditional-drug-discovery-/)*
 
-![Dashboard preview](#) *(add a screenshot of the Overview tab here)*
+![Dashboard preview](dashboard-preview.png)
 
 ## Why this project
 
